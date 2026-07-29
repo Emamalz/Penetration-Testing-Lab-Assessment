@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Penetration Testing Lab Assessment
 
 ![Cyber Security](https://img.shields.io/badge/domain-cybersecurity-blue)
@@ -278,3 +279,7 @@ Recommended security improvements include:
 │       └── social-engineering/
 ├── docs/
 └── report/
+=======
+# Penetration-Testing-Lab-Assessment
+An authorised penetration testing lab project covering reconnaissance, enumeration, controlled exploitation, web application vulnerabilities, password security, and remediation.
+>>>>>>> 09c9681657ae83bcd3af8e0b68e90c3f8ff14f5e
