@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Penetration Testing Lab Assessment
 
 ![Cyber Security](https://img.shields.io/badge/domain-cybersecurity-blue)
