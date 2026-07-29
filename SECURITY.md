@@ -9,4 +9,3 @@ It does not contain:
 - malicious software
 - unauthorised attack material
 
-Any security concerns should be reported responsibly.
