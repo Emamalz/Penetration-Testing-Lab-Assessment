@@ -13,7 +13,7 @@ The project demonstrates a structured penetration testing methodology,
 including reconnaissance, enumeration, vulnerability assessment,
 controlled exploitation, impact analysis, and security recommendations.
 
-The assessment was completed as part of the 6COSC019W Cyber Security
+The assessment was completed as part of the Cyber Security
 module and focused on evaluating deliberately vulnerable systems through
 practical laboratory activities.
 
